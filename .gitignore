@@ -1,0 +1,19 @@
+# 本機執行資料與下載內容
+WebVideos/
+WebVideoDownloader/
+Downloads/
+*.log
+*.part
+*.ytdl
+*.partial
+*.mp4
+*.mkv
+*.webm
+*.ts
+*.來源.txt
+*.exe
+*.zip
+cookies*.txt
+Cookies
+Local State
+DevToolsActivePort
